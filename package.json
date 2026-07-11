@@ -1,0 +1,30 @@
+{
+  "name": "darcy-cli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johnnyvasconcelos/darcy-cli.git"
+  },
+  "bin": {
+    "darcy": "./dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/johnnyvasconcelos/darcy-cli/issues"
+  },
+  "homepage": "https://github.com/johnnyvasconcelos/darcy-cli#readme",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "commander": "^15.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
+}

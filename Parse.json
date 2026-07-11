@@ -1,0 +1,37 @@
+{
+  "action": "create",
+  "target": "form",
+  "attributes": {
+    "class": "bg-white rounded px-4 py-3"
+  },
+  "children": [
+    {
+      "target": "div",
+      "multiplier": 3,
+      "attributes": {
+        "class": "input-area"
+      },
+      "children": [
+        {
+          "target": "input",
+          "attributes": {
+            "type": "text"
+          },
+          "children": []
+        },
+        {
+          "target": "textarea",
+          "attributes": {},
+          "children": []
+        },
+        {
+          "target": "button",
+          "attributes": {
+            "type": "submit"
+          },
+          "children": []
+        }
+      ]
+    }
+  ]
+}
